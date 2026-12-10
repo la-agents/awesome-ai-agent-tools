@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,28 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "ultra",
+      "name": "Ultra",
+      "category": "Research & Data",
+      "github": "https://github.com/ultramcp/ultra-plugins",
+      "website": "https://www.ultramcp.com",
+      "stars": 0,
+      "description": "Connects an AI assistant to a team's Ultra workspace so it can search team knowledge, use shared skills, and create or find work cards",
+      "install": "Remote MCP: https://www.ultramcp.com/mcp (OAuth; registry com.ultramcp/ultra)",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "knowledge",
+        "team",
+        "skills",
+        "remote",
+        "oauth",
+        "mcp"
+      ],
+      "license": "MIT"
     }
   ]
 }
